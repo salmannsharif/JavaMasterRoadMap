@@ -458,7 +458,7 @@ public class AllInOne {
 //          a identifiers . examples are int , char ,switch , class , interface etc...
 
 
-//            Control Statements
+//            Control Statements / Conditional Statement
 //            Control Statements is a block of code that is used to execute the program
 //            based on condition
 
