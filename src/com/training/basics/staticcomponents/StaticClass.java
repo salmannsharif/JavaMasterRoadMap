@@ -31,7 +31,7 @@ class StaticClass
         A a2 = new A();
 
         System.out.println(a1.nonStaticVariable);
-        System.out.println(a1.staticVariable);
+        System.out.println(A.staticVariable);
         a1.nonStaticMethod();
         a1.staticMethod();
 

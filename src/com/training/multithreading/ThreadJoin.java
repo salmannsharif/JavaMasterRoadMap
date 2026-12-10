@@ -15,7 +15,7 @@ public class ThreadJoin {
     public static void main(String[] args) throws InterruptedException {
         A obj = new A();
         obj.start();
-        obj.join();
+//        obj.join();
         System.out.println(obj.j);
     }
 }
