@@ -280,6 +280,32 @@ public class AllInOne {
 
     }
 
+    public static int longestSubString(String s){
+
+//        Input: s = "abcabcbb";
+//        Output : 3
+        char [] ch = s.toCharArray();
+        int maxLength = 0;
+
+        for(int i=0 ; i<ch.length; i++){
+            List<Character> list = new ArrayList<>();
+            for(int j=i; j<ch.length; j++){
+
+                if(list.contains(ch[j])){
+                    break;
+                }
+
+                list.add(ch[j]);
+
+                maxLength = Math.max(maxLength, list.size());
+
+            }
+        }
+
+        return maxLength;
+
+    }
+
 //    public static boolean isAnagram(String str_1 , String str_2){
 //        String str_1 = "listen";
 //        String str_2 = "silent";
@@ -524,6 +550,9 @@ public class AllInOne {
 //        }else{
 //            System.out.println("Given string is a not valid floating point");
 //        }
+
+
+        System.out.println(longestSubString("abcabcbb"));
 
 
 
